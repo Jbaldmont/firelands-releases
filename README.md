@@ -1,1 +1,2 @@
 # firelands-releases
+Installers only
