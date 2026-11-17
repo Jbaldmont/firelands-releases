@@ -1,6 +1,6 @@
 # Firelands — Releases
 
-This repository hosts the release artifacts and auto-update feed for **Firelands**, a desktop sales and distribution management system built for a pharmaceutical distributor.
+This repository hosts the release artifacts and auto-update feed for **Firelands**, a desktop sales and distribution management system.
 
 The application source code lives in a private repository (client project). This repo only contains:
 
